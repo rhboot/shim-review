@@ -184,7 +184,6 @@ Skip this, if you're not using GRUB2.
   * CVE-2022-28734
   * CVE-2022-28735
   * CVE-2022-28736
-  * CVE-2022-28737
 * November 2022
   * Details: https://lists.gnu.org/archive/html/grub-devel/2022-11/msg00059.html, SBAT increase to 3
   * CVE-2022-2601
