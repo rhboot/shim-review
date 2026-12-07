@@ -161,6 +161,9 @@ recommended to **also** include the details of that build and distro
 in the SBAT. This will make it easier to revoke things if we find that
 a whole family of builds are all broken due to a shared vendor patch.
 
+Signed code must not be able to clear the `SbatLevel` EFI variable when
+Secure Boot is active in order to retain secure boot functionality.
+
 ## GRUB
 
 Does the submitter use grub as a bootloader? This is the default
