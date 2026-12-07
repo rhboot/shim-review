@@ -394,6 +394,12 @@ Summarize in one or two sentences, how your secure bootchain works on higher lev
 [your text here]
 
 *******************************************************************************
+### Does your shim load code that support clearing security-relevant EFI variables in Secure Boot?
+Variables such as SbatLevel or starting with SkuSiPolicy must not be cleared while Secure Boot is active.
+*******************************************************************************
+[your text here]
+
+*******************************************************************************
 ### What kernel are you using? Which patches and configuration does it include to enforce Secure Boot?
 *******************************************************************************
 [your text here]
